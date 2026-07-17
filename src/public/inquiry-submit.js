@@ -1,5 +1,5 @@
-(function () {
-  const endpoint = "https://formsubmit.co/ajax/1360727262@qq.com";
+﻿(function () {
+  const endpoint = "https://formsubmit.co/ajax/gloria@arvox-tech.com";
 
   window.submitArvoxInquiry = async function submitArvoxInquiry(form, source) {
     if (window.location.protocol === "file:") {

@@ -1,5 +1,5 @@
-(function () {
-  const phone = "8618027364471";
+﻿(function () {
+  const phone = "8613825021912";
   const message = "Hello%2C%20I%20am%20interested%20in%20your%20products.%20Please%20send%20me%20more%20details.";
   const href = `https://wa.me/${phone}?text=${message}`;
 

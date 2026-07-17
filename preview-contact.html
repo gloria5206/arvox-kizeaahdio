@@ -21,7 +21,7 @@
         </nav>
         <div class="headerActionGroup">
           <a class="formNavCta" href="./preview-b2b-inquiry-form.html">Form</a>
-          <a class="variantCta" href="mailto:info@arvox-tech.com">Email Us</a>
+          <a class="variantCta" href="mailto:gloria@arvox-tech.com">Email Us</a>
         </div>
       </header>
 
@@ -46,8 +46,8 @@
             <span>Sales Support</span>
             <h2>Talk to ARVOX</h2>
             <p>Contact our team for product catalogs, OEM/ODM cooperation and project quotation.</p>
-            <a href="mailto:1360727262@qq.com">1360727262@qq.com</a>
-            <strong>WhatsApp: 0086 18027364471</strong>
+            <a href="mailto:gloria@arvox-tech.com">gloria@arvox-tech.com</a>
+            <strong>WhatsApp: +86 13825021912</strong>
           </div>
         </div>
       </section>
@@ -63,7 +63,7 @@
             </div>
             <div>
               <dt>Email</dt>
-              <dd><a href="mailto:1360727262@qq.com">1360727262@qq.com</a></dd>
+              <dd><a href="mailto:gloria@arvox-tech.com">gloria@arvox-tech.com</a></dd>
             </div>
             <div>
               <dt>Product Lines</dt>
@@ -187,7 +187,7 @@
           setContactError("phone", "Please enter your phone or WhatsApp number.");
           valid = false;
         } else if (!phonePattern.test(phone)) {
-          setContactError("phone", "Use an international format, such as +86 180 0000 0000.");
+          setContactError("phone", "Use an international format, such as +86 13825021912.");
           valid = false;
         }
 
@@ -202,9 +202,9 @@
         try {
           await window.submitArvoxInquiry(contactForm, "ARVOX contact quick inquiry");
           contactForm.reset();
-          setContactStatus("success", "Submitted successfully. Please check 1360727262@qq.com for the inquiry email.");
+          setContactStatus("success", "Submitted successfully. Please check gloria@arvox-tech.com for the inquiry email.");
         } catch (error) {
-          setContactStatus("error", `Submission failed: ${error.message}. Please email 1360727262@qq.com directly.`);
+          setContactStatus("error", `Submission failed: ${error.message}. Please email gloria@arvox-tech.com directly.`);
         } finally {
           button.disabled = false;
           button.textContent = "Submit Inquiry";

@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -18,8 +18,8 @@
               <span>Sales Support</span>
               <h2>Talk to ARVOX</h2>
               <p>Contact our team for product catalogs, OEM/ODM cooperation and project quotation.</p>
-              <a href="mailto:1360727262@qq.com">1360727262@qq.com</a>
-              <strong>WhatsApp: 0086 18027364471</strong>
+              <a href="mailto:gloria@arvox-tech.com">gloria@arvox-tech.com</a>
+              <strong>WhatsApp: +86 13825021912</strong>
             </div>
           </div>
           <span>GLOBAL B2B INQUIRY</span>
@@ -174,7 +174,7 @@
           setError("phone", "Please enter your phone or WhatsApp number.");
           valid = false;
         } else if (!phonePattern.test(phone)) {
-          setError("phone", "Use an international format, such as +86 180 0000 0000.");
+          setError("phone", "Use an international format, such as +86 13825021912.");
           valid = false;
         }
 
@@ -204,9 +204,9 @@
         try {
           await window.submitArvoxInquiry(form, "ARVOX B2B inquiry form");
           form.reset();
-          setStatus("success", "Submitted successfully. Please check 1360727262@qq.com for the inquiry email.");
+          setStatus("success", "Submitted successfully. Please check gloria@arvox-tech.com for the inquiry email.");
         } catch (error) {
-          setStatus("error", `Submission failed: ${error.message}. Please email 1360727262@qq.com directly.`);
+          setStatus("error", `Submission failed: ${error.message}. Please email gloria@arvox-tech.com directly.`);
         } finally {
           button.disabled = false;
           button.textContent = "Submit Inquiry";
