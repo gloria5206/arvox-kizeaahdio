@@ -2462,6 +2462,20 @@ footer img {
   font-size: 14px;
 }
 
+.premiumHotProducts {
+  padding: 40px clamp(20px, 5vw, 76px) 0;
+  background: #fff;
+}
+
+.premiumHotProducts img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #d7e3f2;
+  border-radius: 8px;
+  box-shadow: 0 22px 60px rgba(12, 51, 96, 0.08);
+}
+
 .premiumSystems,
 .premiumProcess,
 .premiumOemShowcase,
@@ -2508,7 +2522,12 @@ footer img {
   line-height: 1.72;
 }
 
-.premiumSystemGrid,
+.premiumSystemGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
 .solutionProductGrid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -3261,6 +3280,93 @@ footer img {
   padding: 0 8px 8px;
 }
 
+.globalProjects {
+  overflow: hidden;
+  padding: 76px 0 84px;
+  border-top: 1px solid #dfe9f5;
+  border-bottom: 1px solid #dfe9f5;
+  background:
+    linear-gradient(180deg, #f5f9fd 0%, #ffffff 44%, #eef5fc 100%);
+}
+
+.globalProjectsHead {
+  padding: 0 clamp(20px, 5vw, 76px);
+  margin-bottom: 30px;
+}
+
+.globalProjectsHead h2 {
+  max-width: 760px;
+}
+
+.globalProjectsHead p {
+  max-width: 590px;
+}
+
+.projectMarquee {
+  position: relative;
+  overflow: hidden;
+  padding: 4px 0 18px;
+}
+
+.projectMarquee::before,
+.projectMarquee::after {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 2;
+  width: clamp(48px, 8vw, 140px);
+  content: "";
+  pointer-events: none;
+}
+
+.projectMarquee::before {
+  left: 0;
+  background: linear-gradient(90deg, #f5f9fd, rgba(245, 249, 253, 0));
+}
+
+.projectMarquee::after {
+  right: 0;
+  background: linear-gradient(270deg, #eef5fc, rgba(238, 245, 252, 0));
+}
+
+.projectTrack {
+  display: flex;
+  width: max-content;
+  gap: 18px;
+  padding-left: clamp(20px, 5vw, 76px);
+  animation: projectScroll 56s linear infinite;
+}
+
+.projectMarquee:hover .projectTrack {
+  animation-play-state: paused;
+}
+
+.projectTrack figure {
+  flex: 0 0 clamp(260px, 26vw, 430px);
+  height: clamp(170px, 18vw, 260px);
+  overflow: hidden;
+  border: 1px solid rgba(198, 216, 235, 0.94);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 22px 58px rgba(17, 43, 78, 0.12);
+}
+
+.projectTrack img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@keyframes projectScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-50% - 9px));
+  }
+}
+
 .premiumContact {
   display: grid;
   grid-template-columns: 1fr 1.05fr;
@@ -3399,6 +3505,60 @@ footer img {
 .premiumForm button,
 .solutionForm button {
   grid-column: 1 / -1;
+}
+
+.homeFooterContact {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.95fr) minmax(420px, 1.35fr) minmax(180px, 0.72fr);
+  gap: clamp(34px, 5vw, 92px);
+  padding: 70px clamp(28px, 5vw, 82px);
+  background: #111315;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.homeFooterBrand img {
+  width: 150px;
+  height: auto;
+  filter: brightness(0) invert(1) opacity(0.62);
+}
+
+.homeFooterBrand p {
+  max-width: 280px;
+  margin-top: 22px;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.homeFooterColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-style: normal;
+}
+
+.homeFooterColumn h2 {
+  margin: 0 0 6px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 0;
+}
+
+.homeFooterColumn a,
+.homeFooterColumn span {
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 16px;
+  line-height: 1.55;
+  text-decoration: none;
+}
+
+.homeFooterColumn a:hover {
+  color: #7fb2ff;
+}
+
+.homeFooterAddress {
+  gap: 12px;
 }
 
 .solutionHero {
@@ -3925,6 +4085,32 @@ footer img {
   line-height: 1.72;
 }
 
+.categoryHeroLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.categoryHeroLinks a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0 15px;
+  border: 1px solid rgba(0, 66, 176, 0.24);
+  border-radius: 999px;
+  color: #0042B0;
+  background: rgba(255, 255, 255, 0.82);
+  font-size: 13px;
+  font-weight: 900;
+  box-shadow: 0 12px 30px rgba(0, 66, 176, 0.08);
+}
+
+.categoryHeroLinks a:hover {
+  border-color: rgba(0, 66, 176, 0.48);
+  background: #ffffff;
+}
+
 .productGroupHero img {
   width: 100%;
   aspect-ratio: 1920 / 750;
@@ -3954,6 +4140,14 @@ footer img {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
+}
+
+.productGroupGridTwo {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.productSubGroupGrid a {
+  min-height: 104px;
 }
 
 .productGroupGrid a {
@@ -3995,6 +4189,119 @@ footer img {
 
 .productGroupProductSection:target {
   display: block;
+}
+
+.categoryBuyerGuide {
+  margin: 0 clamp(20px, 5vw, 76px) 88px;
+  padding: clamp(28px, 3vw, 42px);
+  border: 1px solid rgba(205, 219, 236, 0.9);
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(0, 66, 176, 0.08), transparent 34%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(242, 248, 255, 0.82));
+  box-shadow: 0 26px 72px rgba(20, 42, 76, 0.08);
+}
+
+.categoryBuyerGuideHeader {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  gap: 12px;
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+.categoryBuyerGuideHeader span {
+  display: block;
+  margin-bottom: 12px;
+  color: #0042B0;
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.categoryBuyerGuideHeader h2 {
+  max-width: 780px;
+  margin: 0 auto;
+  color: #101828;
+  font-size: clamp(28px, 3vw, 42px);
+  line-height: 1.08;
+  text-align: center;
+}
+
+.categoryBuyerGuideHeader p {
+  max-width: 820px;
+  margin: 0 auto;
+  color: #526070;
+  font-size: 16px;
+  line-height: 1.72;
+}
+
+.categoryBuyerGuideGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.categoryBuyerGuideGrid article {
+  min-height: 260px;
+  padding: 24px;
+  border: 1px solid rgba(205, 219, 236, 0.92);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 20px 46px rgba(20, 42, 76, 0.06);
+}
+
+.categoryBuyerGuideGrid article > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  color: #ffffff;
+  background: #0042B0;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.categoryBuyerGuideGrid h3 {
+  margin-bottom: 12px;
+  color: #101828;
+  font-size: 19px;
+  line-height: 1.26;
+}
+
+.categoryBuyerGuideGrid p {
+  color: #526070;
+  font-size: 15px;
+  line-height: 1.68;
+}
+
+.categoryGuideLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 18px;
+}
+
+.categoryGuideLinks a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid rgba(0, 66, 176, 0.24);
+  border-radius: 999px;
+  color: #0042B0;
+  background: rgba(240, 247, 255, 0.86);
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.categoryGuideLinks a:hover {
+  border-color: rgba(0, 66, 176, 0.48);
+  background: #ffffff;
 }
 
 .productListingGrid {
@@ -4107,6 +4414,51 @@ footer img {
   max-width: 760px;
   font-size: clamp(32px, 3.5vw, 54px);
   line-height: 1.06;
+}
+
+.columnSpeakerSpecPanel {
+  padding: 64px clamp(20px, 5vw, 76px);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.98), rgba(241, 247, 255, 0.9)),
+    radial-gradient(circle at 95% 8%, rgba(0, 66, 176, 0.08), transparent 36%);
+  border-top: 1px solid #dbe6f2;
+  border-bottom: 1px solid #dbe6f2;
+}
+
+.columnSpeakerSpecGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 26px;
+}
+
+.columnSpeakerSpecGrid table {
+  width: 100%;
+  overflow: hidden;
+  border-spacing: 0;
+  border: 1px solid rgba(205, 219, 236, 0.95);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 22px 50px rgba(20, 42, 76, 0.08);
+}
+
+.columnSpeakerSpecGrid th,
+.columnSpeakerSpecGrid td {
+  padding: 15px 16px;
+  border-bottom: 1px solid rgba(205, 219, 236, 0.85);
+  color: #172133;
+  font-size: 14px;
+  text-align: left;
+}
+
+.columnSpeakerSpecGrid th {
+  background: #0042B0;
+  color: #fff;
+  font-weight: 900;
+}
+
+.columnSpeakerSpecGrid tr:last-child td {
+  border-bottom: 0;
 }
 
 .matrixProductHero p {
@@ -4272,6 +4624,41 @@ footer img {
 
 .matrixDetailStack img {
   width: 100%;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.copiedProductContent {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 54px 0 88px;
+}
+
+.copiedWpContent {
+  display: grid;
+  gap: 18px;
+  color: #1f2937;
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.copiedWpContent p {
+  margin: 0;
+}
+
+.copiedWpContent strong,
+.copiedWpContent span {
+  color: #101828;
+  font-weight: 900;
+}
+
+.copiedWpContent img {
+  display: block;
+  width: min(100%, 920px);
+  height: auto;
+  margin: 0 auto;
   border: 0;
   border-radius: 0;
   background: transparent;
@@ -5189,6 +5576,7 @@ footer img {
   .premiumManufacturing,
   .premiumQuality,
   .premiumContact,
+  .homeFooterContact,
   .solutionHero,
   .solutionSeo,
   .solutionLead {
@@ -5337,6 +5725,7 @@ footer img {
   .premiumMaterials,
   .premiumManufacturing,
   .premiumContact,
+  .homeFooterContact,
   .solutionHero,
   .solutionProducts,
   .solutionSeo,
@@ -5873,5 +6262,97 @@ footer img {
   .aboutMaterialTableRow article + article {
     border-left: 0;
     border-top: 1px solid #d6e3f2;
+  }
+}
+
+.seoFaq {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding: 56px clamp(40px, 4vw, 80px);
+  background: #f7f9fc;
+  border-top: 1px solid #dfe9f5;
+  border-bottom: 1px solid #dfe9f5;
+}
+
+.seoFaqInner {
+  width: 100%;
+  max-width: 1720px;
+  margin: 0 auto;
+}
+
+.seoFaq .eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.seoFaq h2 {
+  margin: 0 0 24px;
+  color: #111827;
+  font-size: clamp(34px, 3.2vw, 52px);
+  line-height: 1.08;
+}
+
+.seoFaqGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.seoFaq details {
+  min-height: 168px;
+  padding: 24px 26px;
+  border: 1px solid #cfe0f3;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 22px 54px rgba(11, 45, 93, 0.09);
+}
+
+.seoFaq summary {
+  cursor: pointer;
+  color: #122033;
+  font-size: 17px;
+  font-weight: 900;
+  line-height: 1.35;
+}
+
+.seoFaq p {
+  margin: 14px 0 0;
+  color: #526070;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+@media (max-width: 980px) {
+  .categoryBuyerGuideHeader,
+  .categoryBuyerGuideGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .categoryBuyerGuideGrid article {
+    min-height: 0;
+  }
+
+  .seoFaqGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .seoFaq details {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 620px) {
+  .categoryBuyerGuide {
+    margin: 0 16px 58px;
+    padding: 22px;
+  }
+
+  .seoFaq {
+    padding: 42px 20px;
   }
 }
